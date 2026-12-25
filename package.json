@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "description": "WebSec Checker — scan a website's HTTPS and security headers, get a 0-100 score, grade and plain-language fixes. Built with Next.js, TypeScript & Tailwind CSS.",
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "name": "website-security-checker",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "test": "node --test \"tests/*.test.ts\""
+  },
+  "version": "1.0.0"
+}
