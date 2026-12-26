@@ -4,7 +4,7 @@ Enter a website URL and get a **0–100 security score with a grade (A–F)**.
 The scan runs on the server: it follows redirects, reads the site's response
 headers, and explains every finding in plain language with the fix.
 
-**Live demo:** _TODO: add Vercel URL after deploying_
+**Live demo:** https://website-security-checker-dun.vercel.app
 
 ## Features
 
